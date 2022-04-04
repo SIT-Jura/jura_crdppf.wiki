@@ -12,7 +12,9 @@ xml : [https://geo-test.jura.ch/crdppf_server/getegrid/xml/?EN=2585515,1249442](
 
 json : [https://geo-test.jura.ch/crdppf_server/getegrid/json/?EN=2585515,1249442](https://geo-test.jura.ch/crdppf_server/getegrid/json/?EN=2585515,1249442)
 
-Adresse xml : [https://geo-test.jura.ch/crdppf_server/getegrid/xml/?POSTALCODE=2805&LOCALISATION=Bellerive&NUMBER=1](https://geo-test.jura.ch/crdppf_server/getegrid/xml/?POSTALCODE=2805&LOCALISATION=Bellerive&NUMBER=1)
+### Adresse :
+xml : [https://geo-test.jura.ch/crdppf_server/getegrid/xml/?POSTALCODE=2805&LOCALISATION=Bellerive&NUMBER=1](https://geo-test.jura.ch/crdppf_server/getegrid/xml/?POSTALCODE=2805&LOCALISATION=Bellerive&NUMBER=1)
+json : [https://geo-test.jura.ch/crdppf_server/getegrid/json/?POSTALCODE=2805&LOCALISATION=Bellerive&NUMBER=1](https://geo-test.jura.ch/crdppf_server/getegrid/json/?POSTALCODE=2805&LOCALISATION=Bellerive&NUMBER=1)
 
 Adresse + géometrie xml : [https://geo-test.jura.ch/crdppf_server/getegrid/xml/?GEOMETRY=true&POSTALCODE=2900&LOCALISATION=Aérodrome&NUMBER=130](https://geo-test.jura.ch/crdppf_server/getegrid/xml/?GEOMETRY=true&POSTALCODE=2900&LOCALISATION=A%C3%A9rodrome&NUMBER=130)
 
