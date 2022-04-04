@@ -15,15 +15,19 @@ json : [https://geo-test.jura.ch/crdppf_server/extract/json/?GEOMETRY=true&EGRID
 
 ### Extrait type :
 R108 Aéroports xml : [https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH240644706239](https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH240644706239)
+
 R108 Aéroports json : [https://geo-test.jura.ch/crdppf_server/extract/json?EGRID=CH240644706239](https://geo-test.jura.ch/crdppf_server/extract/json?EGRID=CH240644706239)
 
 R116 Sites pollués xml : [https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH527936440680](https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH527936440680)
+
 R116 Sites pollués json : [https://geo-test.jura.ch/crdppf_server/extract/json?EGRID=CH527936440680](https://geo-test.jura.ch/crdppf_server/extract/json?EGRID=CH527936440680)
 
 R145 Degré de sensibilité xml : [https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH285944067416](https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH285944067416)
+
 R145 Degré de sensibilité json : [https://geo-test.jura.ch/crdppf_server/extract/json?EGRID=CH285944067416](https://geo-test.jura.ch/crdppf_server/extract/json?EGRID=CH285944067416)
 
 R157 Limite forestière statique xml : [https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH859244770686](https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH859244770686)
+
 R157 Limite forestière statique json : [https://geo-test.jura.ch/crdppf_server/extract/json?EGRID=CH859244770686](https://geo-test.jura.ch/crdppf_server/extract/json?EGRID=CH859244770686)
 
 ### Extrait basé sur IDENTDN : 
