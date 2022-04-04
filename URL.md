@@ -26,7 +26,7 @@ R116 Sites pollués : [https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=
 
 R145 Degré de sensibilité : [https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH285944067416](https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH285944067416)
 
-R157 Limite forestière statique : [https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH859244770686]https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH859244770686)
+R157 Limite forestière statique : [https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH859244770686](https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH859244770686)
 
 ### Lien sur le client via egrid
 [https://geo-test.jura.ch/crdppf/?lang=fr&egrid=CH487944067289](https://geo-test.jura.ch/crdppf/?lang=fr&egrid=CH487944067289)
