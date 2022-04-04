@@ -1,12 +1,22 @@
 # URL pour serveur de test
 Client : [https://geo-test.jura.ch/crdppf/](https://geo-test.jura.ch/crdppf/)
 
-## Extrait :
+### Extrait :
 xml : [https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH285944067416](https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH285944067416)
 
 json : [https://geo-test.jura.ch/crdppf_server/extract/json?EGRID=CH285944067416](https://geo-test.jura.ch/crdppf_server/extract/json?EGRID=CH285944067416)
 
 pdf : [https://geo-test.jura.ch/crdppf_server/extract/pdf?EGRID=CH285944067416](https://geo-test.jura.ch/crdppf_server/extract/pdf?EGRID=CH285944067416)
+
+### Extrait avec géométrie : 
+xml : [https://geo-test.jura.ch/crdppf_server/extract/xml/?GEOMETRY=true&EGRID=CH234479067030](https://geo-test.jura.ch/crdppf_server/extract/xml/?GEOMETRY=true&EGRID=CH234479067030)
+
+json : [https://geo-test.jura.ch/crdppf_server/extract/json/?GEOMETRY=true&EGRID=CH234479067030](https://geo-test.jura.ch/crdppf_server/extract/json/?GEOMETRY=true&EGRID=CH234479067030)
+
+### Extrait basé sur IDENTDN : 
+xml : [https://geo-test.jura.ch/crdppf_server/extractt/xml/?IDENTDN=6711_6&NUMBER=6](https://geo-test.jura.ch/crdppf_server/extract/xml/?IDENTDN=6711_6&NUMBER=6)
+
+json : [https://geo-test.jura.ch/crdppf_server/extractt/json/?IDENTDN=6711_6&NUMBER=6](https://geo-test.jura.ch/crdppf_server/extract/json/?IDENTDN=6711_6&NUMBER=6)
 
 ### Coordonnée :
 xml : [https://geo-test.jura.ch/crdppf_server/getegrid/xml/?EN=2585515,1249442](https://geo-test.jura.ch/crdppf_server/getegrid/xml/?EN=2585515,1249442)
@@ -18,16 +28,17 @@ xml : [https://geo-test.jura.ch/crdppf_server/getegrid/xml/?POSTALCODE=2805&LOCA
 
 json : [https://geo-test.jura.ch/crdppf_server/getegrid/json/?POSTALCODE=2805&LOCALISATION=Bellerive&NUMBER=1](https://geo-test.jura.ch/crdppf_server/getegrid/json/?POSTALCODE=2805&LOCALISATION=Bellerive&NUMBER=1)
 
-### Adresse avec géométrie
+### Adresse avec géométrie :
 xml : [https://geo-test.jura.ch/crdppf_server/getegrid/xml/?GEOMETRY=true&POSTALCODE=2900&LOCALISATION=Aérodrome&NUMBER=130](https://geo-test.jura.ch/crdppf_server/getegrid/xml/?GEOMETRY=true&POSTALCODE=2900&LOCALISATION=A%C3%A9rodrome&NUMBER=130)
 
 json : [https://geo-test.jura.ch/crdppf_server/getegrid/json/?GEOMETRY=true&POSTALCODE=2900&LOCALISATION=Aérodrome&NUMBER=130](https://geo-test.jura.ch/crdppf_server/getegrid/json/?GEOMETRY=true&POSTALCODE=2900&LOCALISATION=A%C3%A9rodrome&NUMBER=130)
 
-Capabilities xml : [https://geo-test.jura.ch/crdppf_server/capabilities/xml](https://geo-test.jura.ch/crdppf/capabilities/xml)
+### Capabilities : 
+xml : [https://geo-test.jura.ch/crdppf_server/capabilities/xml](https://geo-test.jura.ch/crdppf/capabilities/xml)
 
-Extrait xml + géométrie : [https://geo-test.jura.ch/crdppf_server/extract/xml/?GEOMETRY=true&EGRID=CH234479067030](https://geo-test.jura.ch/crdppf_server/extract/xml/?GEOMETRY=true&EGRID=CH234479067030)
 
-Extrait xml basé sur IDENTDN : [https://geo-test.jura.ch/crdppf_server/extractt/xml/?IDENTDN=6711_6&NUMBER=6](https://geo-test.jura.ch/crdppf_server/extract/xml/?IDENTDN=6711_6&NUMBER=6)
+
+
 
 ### Extrait type :
 R108 Aéroports xml : [https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH240644706239](https://geo-test.jura.ch/crdppf_server/extract/xml?EGRID=CH240644706239)
