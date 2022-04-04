@@ -31,9 +31,9 @@ R157 Limite forestière statique xml : [https://geo-test.jura.ch/crdppf_server/e
 R157 Limite forestière statique json : [https://geo-test.jura.ch/crdppf_server/extract/json?EGRID=CH859244770686](https://geo-test.jura.ch/crdppf_server/extract/json?EGRID=CH859244770686)
 
 ### Extrait basé sur IDENTDN : 
-xml : [https://geo-test.jura.ch/crdppf_server/extractt/xml/?IDENTDN=6711_6&NUMBER=6](https://geo-test.jura.ch/crdppf_server/extract/xml/?IDENTDN=6711_6&NUMBER=6)
+xml : [https://geo-test.jura.ch/crdppf_server/extract/xml/?IDENTDN=6711_6&NUMBER=6](https://geo-test.jura.ch/crdppf_server/extract/xml/?IDENTDN=6711_6&NUMBER=6)
 
-json : [https://geo-test.jura.ch/crdppf_server/extractt/json/?IDENTDN=6711_6&NUMBER=6](https://geo-test.jura.ch/crdppf_server/extract/json/?IDENTDN=6711_6&NUMBER=6)
+json : [https://geo-test.jura.ch/crdppf_server/extract/json/?IDENTDN=6711_6&NUMBER=6](https://geo-test.jura.ch/crdppf_server/extract/json/?IDENTDN=6711_6&NUMBER=6)
 
 ### Coordonnée :
 xml : [https://geo-test.jura.ch/crdppf_server/getegrid/xml/?EN=2585515,1249442](https://geo-test.jura.ch/crdppf_server/getegrid/xml/?EN=2585515,1249442)
@@ -51,7 +51,14 @@ xml : [https://geo-test.jura.ch/crdppf_server/getegrid/xml/?GEOMETRY=true&POSTAL
 json : [https://geo-test.jura.ch/crdppf_server/getegrid/json/?GEOMETRY=true&POSTALCODE=2900&LOCALISATION=Aérodrome&NUMBER=130](https://geo-test.jura.ch/crdppf_server/getegrid/json/?GEOMETRY=true&POSTALCODE=2900&LOCALISATION=A%C3%A9rodrome&NUMBER=130)
 
 ### Capabilities : 
-xml : [https://geo-test.jura.ch/crdppf_server/capabilities/xml](https://geo-test.jura.ch/crdppf/capabilities/xml)
+xml : [https://geo-test.jura.ch/crdppf_server/capabilities/xml](https://geo-test.jura.ch/crdppf_server/capabilities/xml)
+
+json : [https://geo-test.jura.ch/crdppf_server/capabilities/json](https://geo-test.jura.ch/crdppf_server/capabilities/json)
+
+### Versions :
+xml : [https://geo-test.jura.ch/crdppf_server/versions/xml](https://geo-test.jura.ch/crdppf_server/versions/xml)
+
+json : [https://geo-test.jura.ch/crdppf_server/versions/json](https://geo-test.jura.ch/crdppf_server/versions/json)
 
 ### Lien sur le client via egrid
 [https://geo-test.jura.ch/crdppf/?lang=fr&egrid=CH487944067289](https://geo-test.jura.ch/crdppf/?lang=fr&egrid=CH487944067289)
