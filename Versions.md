@@ -1,10 +1,10 @@
 # pyramid_oereb
-Mise à jour dans le fichier : /jura_crdppf/client/setup.py
+Mise à jour dans le fichier : `/jura_crdppf/client/setup.py`
 * Version pyramid_oereb :
  [https://github.com/openoereb/pyramid_oereb/tags](https://github.com/openoereb/pyramid_oereb/tags)
 
 # pyramid_client
-Mise à jour dans le fichier : /jura_crdppf/client/setup.py
+Mise à jour dans le fichier : `/jura_crdppf/client/setup.py`
 * Version pyramid_client :
   [https://pypi.org/project/oereb-client/#history](https://pypi.org/project/oereb-client/#history)
 
