@@ -8,6 +8,8 @@ json : [https://geo.jura.ch/crdppf_server/extract/json?EGRID=CH285944067416](htt
 
 pdf : [https://geo.jura.ch/crdppf_server/extract/pdf?EGRID=CH285944067416](https://geo.jura.ch/crdppf_server/extract/pdf?EGRID=CH285944067416)
 
+html : [https://geo.jura.ch/crdppf_server/extract/url?EGRID=CH285944067416](https://geo.jura.ch/crdppf_server/extract/url?EGRID=CH285944067416)
+
 Application : [https://geo.jura.ch/crdppf/?lang=fr&egrid=CH285944067416](https://geo.jura.ch/crdppf/?lang=fr&egrid=CH285944067416)
 
 ### Extrait avec géométrie : 
