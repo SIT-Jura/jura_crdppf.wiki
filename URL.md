@@ -76,11 +76,5 @@ xml : [https://geo.jura.ch/crdppf_server/versions/xml](https://geo.jura.ch/crdpp
 
 json : [https://geo.jura.ch/crdppf_server/versions/json](https://geo.jura.ch/crdppf_server/versions/json)
 
-### Lien sur le client via egrid
-[https://geo.jura.ch/crdppf/?lang=fr&egrid=CH487944067289](https://geo.jura.ch/crdppf/?lang=fr&egrid=CH487944067289)
-
-# URL pour serveur de prod
-Remplacer https://geo.jura.ch par https://geo.jura.ch
-
 ### Lien sur le GéoPortail via egrid
 [https://geo.jura.ch/theme/POI?wfs_layer=cadastre_bienfond&wfs_egris_egrid=CH770671664492](https://geo.jura.ch/theme/POI?wfs_layer=cadastre_bienfond&wfs_egris_egrid=CH770671664492)
