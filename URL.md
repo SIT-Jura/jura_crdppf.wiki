@@ -17,27 +17,39 @@ xml : [https://geo.jura.ch/crdppf_server/extract/xml/?GEOMETRY=true&EGRID=CH2344
 
 json : [https://geo.jura.ch/crdppf_server/extract/json/?GEOMETRY=true&EGRID=CH234479067030](https://geo.jura.ch/crdppf_server/extract/json/?GEOMETRY=true&EGRID=CH234479067030)
 
+html : [https://geo.jura.ch/crdppf_server/extract/url/?GEOMETRY=true&EGRID=CH234479067030](https://geo.jura.ch/crdppf_server/extract/url/?GEOMETRY=true&EGRID=CH234479067030)
+
 ### Extrait type :
 R108 Aéroports xml : [https://geo.jura.ch/crdppf_server/extract/xml?EGRID=CH240644706239](https://geo.jura.ch/crdppf_server/extract/xml?EGRID=CH240644706239)
 
 R108 Aéroports json : [https://geo.jura.ch/crdppf_server/extract/json?EGRID=CH240644706239](https://geo.jura.ch/crdppf_server/extract/json?EGRID=CH240644706239)
 
+R108 Aéroports html : [https://geo.jura.ch/crdppf_server/extract/url?EGRID=CH240644706239](https://geo.jura.ch/crdppf_server/extract/url?EGRID=CH240644706239)
+
 R116 Sites pollués xml : [https://geo.jura.ch/crdppf_server/extract/xml?EGRID=CH527936440680](https://geo.jura.ch/crdppf_server/extract/xml?EGRID=CH527936440680)
 
 R116 Sites pollués json : [https://geo.jura.ch/crdppf_server/extract/json?EGRID=CH527936440680](https://geo.jura.ch/crdppf_server/extract/json?EGRID=CH527936440680)
+
+R116 Sites pollués html : [https://geo.jura.ch/crdppf_server/extract/url?EGRID=CH527936440680](https://geo.jura.ch/crdppf_server/extract/url?EGRID=CH527936440680)
 
 R145 Degré de sensibilité xml : [https://geo.jura.ch/crdppf_server/extract/xml?EGRID=CH285944067416](https://geo.jura.ch/crdppf_server/extract/xml?EGRID=CH285944067416)
 
 R145 Degré de sensibilité json : [https://geo.jura.ch/crdppf_server/extract/json?EGRID=CH285944067416](https://geo.jura.ch/crdppf_server/extract/json?EGRID=CH285944067416)
 
+R145 Degré de sensibilité html : [https://geo.jura.ch/crdppf_server/extract/url?EGRID=CH285944067416](https://geo.jura.ch/crdppf_server/extract/url?EGRID=CH285944067416)
+
 R157 Limite forestière statique xml : [https://geo.jura.ch/crdppf_server/extract/xml?EGRID=CH859244770686](https://geo.jura.ch/crdppf_server/extract/xml?EGRID=CH859244770686)
 
 R157 Limite forestière statique json : [https://geo.jura.ch/crdppf_server/extract/json?EGRID=CH859244770686](https://geo.jura.ch/crdppf_server/extract/json?EGRID=CH859244770686)
+
+R157 Limite forestière statique html : [https://geo.jura.ch/crdppf_server/extract/url?EGRID=CH859244770686](https://geo.jura.ch/crdppf_server/extract/url?EGRID=CH859244770686)
 
 ### Extrait basé sur IDENTDN : 
 xml : [https://geo.jura.ch/crdppf_server/extract/xml/?IDENTDN=6711_6&NUMBER=6](https://geo.jura.ch/crdppf_server/extract/xml/?IDENTDN=6711_6&NUMBER=6)
 
 json : [https://geo.jura.ch/crdppf_server/extract/json/?IDENTDN=6711_6&NUMBER=6](https://geo.jura.ch/crdppf_server/extract/json/?IDENTDN=6711_6&NUMBER=6)
+
+html : [https://geo.jura.ch/crdppf_server/extract/url/?IDENTDN=6711_6&NUMBER=6](https://geo.jura.ch/crdppf_server/extract/url/?IDENTDN=6711_6&NUMBER=6)
 
 ### Coordonnée :
 xml : [https://geo.jura.ch/crdppf_server/getegrid/xml/?EN=2585515,1249442](https://geo.jura.ch/crdppf_server/getegrid/xml/?EN=2585515,1249442)
