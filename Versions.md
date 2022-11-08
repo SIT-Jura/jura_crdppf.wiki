@@ -23,3 +23,4 @@ Pour connaitre les endroits à modifier, faire :
 **Ne pas oublier de remettre les valeurs de base après les tests**
 
 # pyramid_oereb_mfp
+Mise à jour dans les fichiers : `/jura_crdppf/print/print-apps/oereb`
