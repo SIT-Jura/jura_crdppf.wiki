@@ -24,3 +24,5 @@ Pour connaitre les endroits à modifier, faire :
 
 # pyramid_oereb_mfp
 Mise à jour dans les fichiers : `/jura_crdppf/print/print-apps/oereb`
+* Version pyramid_oereb_mfp :
+[https://github.com/openoereb/pyramid_oereb_mfp/tags](https://github.com/openoereb/pyramid_oereb_mfp/tags)
