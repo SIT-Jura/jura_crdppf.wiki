@@ -12,6 +12,8 @@ Il doit y avoir un doublon du crdppf_default
 les supprimer avec :
 
 `docker network rm ID`
+
 effectuer `./refresh`
+
 le problème devrait être résolu
 
