@@ -4,11 +4,14 @@ Cette erreur est apparu une fois, le 24.11.2024
 ![image](https://github.com/SIT-Jura/jura_crdppf/assets/2852688/ed6abfae-994e-4431-a0e7-9bf792e92531)
 
 Pour la résoudre, se rendre dans le répertoire de l'instance principale
+
 `docker network ls`
+
 Permet de récupérer la liste
 Il doit y avoir un doublon du crdppf_default
 les supprimer avec :
+
 `docker network rm ID`
 effectuer `./refresh`
-le problème dervait être résolu
+le problème devrait être résolu
 
