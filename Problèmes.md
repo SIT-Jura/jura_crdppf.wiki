@@ -1,5 +1,5 @@
 # Error : 2 matches found based on name: network crdppf_default is ambiguous
-Cette erreur est apparu une fois, le 24.11.2024
+Cette erreur est apparu la 1ère fois, le 24.11.2024
 
 ![image](https://github.com/SIT-Jura/jura_crdppf/assets/2852688/ed6abfae-994e-4431-a0e7-9bf792e92531)
 
