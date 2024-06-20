@@ -51,10 +51,15 @@ json : [https://geo.jura.ch/crdppf_server/extract/json/?IDENTDN=6711_6&NUMBER=6]
 
 html : [https://geo.jura.ch/crdppf_server/extract/url/?IDENTDN=6711_6&NUMBER=6](https://geo.jura.ch/crdppf_server/extract/url/?IDENTDN=6711_6&NUMBER=6)
 
-### Coordonnée :
+### Coordonnée MN95 :
 xml : [https://geo.jura.ch/crdppf_server/getegrid/xml/?EN=2585515,1249442](https://geo.jura.ch/crdppf_server/getegrid/xml/?EN=2585515,1249442)
 
 json : [https://geo.jura.ch/crdppf_server/getegrid/json/?EN=2585515,1249442](https://geo.jura.ch/crdppf_server/getegrid/json/?EN=2585515,1249442)
+
+### Coordonnée WGS84 :
+xml : [https://geo.jura.ch/crdppf_server/getegrid/xml/?GNSS=47.36903,7.35624](https://geo.jura.ch/crdppf_server/getegrid/xml/?GNSS=47.36903,7.35624)
+
+json : [https://geo.jura.ch/crdppf_server/getegrid/json/?GNSS=47.36903,7.35624](https://geo.jura.ch/crdppf_server/getegrid/xml/?GNSS=47.36903,7.35624)
 
 ### Adresse :
 xml : [https://geo.jura.ch/crdppf_server/getegrid/xml/?POSTALCODE=2805&LOCALISATION=Bellerive&NUMBER=1](https://geo.jura.ch/crdppf_server/getegrid/xml/?POSTALCODE=2805&LOCALISATION=Bellerive&NUMBER=1)
