@@ -20,9 +20,9 @@ json : [https://geo.jura.ch/crdppf_server/extract/json/?GEOMETRY=true&EGRID=CH23
 html : [https://geo.jura.ch/crdppf_server/extract/url/?GEOMETRY=true&EGRID=CH234479067030](https://geo.jura.ch/crdppf_server/extract/url/?GEOMETRY=true&EGRID=CH234479067030)
 
 ### Extrait avec images :
-xml : [https://geo.jura.ch/crdppf_server/extract/xml?EGRID=CH285944067416&WITHIMAGES=true] (https://geo.jura.ch/crdppf_server/extract/xml?EGRID=CH285944067416&WITHIMAGES=true)
+xml : (https://geo.jura.ch/crdppf_server/extract/xml?EGRID=CH285944067416&WITHIMAGES=true)
 
-json : [https://geo.jura.ch/crdppf_server/extract/json?EGRID=CH285944067416&WITHIMAGES=true] (https://geo.jura.ch/crdppf_server/extract/json?EGRID=CH285944067416&WITHIMAGES=true)
+json :(https://geo.jura.ch/crdppf_server/extract/json?EGRID=CH285944067416&WITHIMAGES=true)
 
 ### Extrait type :
 R108 Aéroports xml : [https://geo.jura.ch/crdppf_server/extract/xml?EGRID=CH240644706239](https://geo.jura.ch/crdppf_server/extract/xml?EGRID=CH240644706239)
