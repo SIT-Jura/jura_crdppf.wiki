@@ -27,5 +27,5 @@ Mise à jour dans les fichiers : `/jura_crdppf/print/print-apps/oereb`
 * Version pyramid_oereb_mfp :
 [https://github.com/openoereb/pyramid_oereb_mfp/tags](https://github.com/openoereb/pyramid_oereb_mfp/tags)
 
-# La version du Python
+# Python
 Il faut modifier la première ligne du Makefile, et utiliser le numéro de la version la plus récente du python qui est disponible sur le serveur.
