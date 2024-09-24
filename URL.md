@@ -87,4 +87,4 @@ xml : [https://geo.jura.ch/crdppf_server/versions/xml](https://geo.jura.ch/crdpp
 json : [https://geo.jura.ch/crdppf_server/versions/json](https://geo.jura.ch/crdppf_server/versions/json)
 
 ### Lien sur le GéoPortail via egrid
-[https://geo.jura.ch/theme/POI?wfs_layer=cadastre_bienfond&wfs_egris_egrid=CH770671664492](https://geo.jura.ch/theme/POI?wfs_layer=cadastre_bienfond&wfs_egris_egrid=CH770671664492)
+[https://geo.jura.ch/theme/POI?wfs_layer=sdt_01_04_md_sit_bf_interrogation&wfs_egris_egrid=CH770671664492](https://geo.jura.ch/theme/POI?wfs_layer=cadastre_bienfond&wfs_egris_egrid=CH770671664492)
