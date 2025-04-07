@@ -29,7 +29,3 @@ Mise à jour dans les fichiers : `/jura_crdppf/print/print-apps/oereb`
 
 # Python
 Il faut modifier la première ligne du Makefile, et utiliser le numéro de la version la plus récente du python qui est disponible sur le serveur.
-
-# Monitoring
-Lien permettant de vérifier l'état du pyramid_oereb des cantons : 
-[https://monitoring.oereb.services/](https://monitoring.oereb.services/)
