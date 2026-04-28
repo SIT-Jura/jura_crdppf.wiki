@@ -91,4 +91,4 @@ json : [https://geo.jura.ch/crdppf_server/versions/json](https://geo.jura.ch/crd
 
 # Monitoring
 Lien permettant de vérifier l'état du pyramid_oereb des cantons : 
-[https://results.swisstopo-oereb.swisstopo.cloud/](https://results.swisstopo-oereb.swisstopo.cloud/)
+[oereb_checker](https://results.swisstopo-oereb.swisstopo.cloud/)
